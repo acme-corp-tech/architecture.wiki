@@ -1,0 +1,1 @@
+![Components diagram](./acme.svg)
