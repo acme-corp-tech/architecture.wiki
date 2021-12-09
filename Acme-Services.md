@@ -19,3 +19,7 @@
 ## Order Service
 
 [![Order System](order_system.svg)](order_system.svg)
+
+## Payment Service
+
+[![Payment System](payment_system.svg)](payment_system.svg)
